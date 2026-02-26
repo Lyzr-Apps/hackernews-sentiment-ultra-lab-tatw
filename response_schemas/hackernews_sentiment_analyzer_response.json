@@ -1,0 +1,76 @@
+{
+  "agent_name": "hackernews_sentiment_analyzer",
+  "agent_id": "69a027b18ded04faf8347c28",
+  "description": "Analyzes HackerNews discussions to provide market sentiment analysis for products and technologies",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "product_name": "string",
+    "overall_sentiment": "string",
+    "sentiment_score": "number",
+    "confidence_level": "string",
+    "discussion_volume": "string",
+    "summary": "string",
+    "positive_themes": [
+      {
+        "theme": "string",
+        "description": "string",
+        "frequency": "string"
+      }
+    ],
+    "negative_themes": [
+      {
+        "theme": "string",
+        "description": "string",
+        "frequency": "string"
+      }
+    ],
+    "notable_comments": [
+      {
+        "quote": "string",
+        "sentiment": "string",
+        "context": "string"
+      }
+    ],
+    "market_insights": [
+      "string"
+    ],
+    "data_sources_count": "number",
+    "analysis_period": "string"
+  },
+  "example_response": {
+    "product_name": "The product or technology analyzed",
+    "overall_sentiment": "Overall sentiment: Positive, Negative, Mixed, or Neutral",
+    "sentiment_score": 0,
+    "confidence_level": "Confidence in the analysis: High, Medium, or Low based on data availability",
+    "discussion_volume": "Volume of discussions found: High, Medium, Low, or Very Low",
+    "summary": "A comprehensive 2-3 sentence summary of the overall sentiment",
+    "positive_themes": [
+      {
+        "theme": "Name of the positive theme",
+        "description": "Brief description of this theme",
+        "frequency": "How often this theme appears: Common, Occasional, Rare"
+      }
+    ],
+    "negative_themes": [
+      {
+        "theme": "Name of the negative theme",
+        "description": "Brief description of this theme",
+        "frequency": "How often this theme appears: Common, Occasional, Rare"
+      }
+    ],
+    "notable_comments": [
+      {
+        "quote": "A notable quote or paraphrased comment",
+        "sentiment": "Sentiment of this comment: Positive, Negative, or Neutral",
+        "context": "Brief context about where this was discussed"
+      }
+    ],
+    "market_insights": [
+      "sample string"
+    ],
+    "data_sources_count": 0,
+    "analysis_period": "Time period of the discussions analyzed"
+  }
+}

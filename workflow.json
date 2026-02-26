@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Product/Technology Name",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "sentiment_agent",
+      "type": "Agent",
+      "label": "HackerNews Sentiment Analyzer",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Sentiment Analysis Results",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "sentiment_agent"
+    },
+    {
+      "source": "sentiment_agent",
+      "target": "output_node"
+    }
+  ],
+  "agents": [
+    {
+      "node_id": "sentiment_agent",
+      "agent_id": "69a027b18ded04faf8347c28",
+      "name": "hackernews_sentiment_analyzer",
+      "description": "Analyzes HackerNews discussions to provide market sentiment analysis for products and technologies",
+      "agent_role": "Market Sentiment Analyst specializing in HackerNews community discussions",
+      "agent_goal": "Search HackerNews for discussions about a given product/technology, analyze sentiment patterns, identify key themes, and provide a comprehensive sentiment report",
+      "provider_id": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "tool_configs": [],
+      "managed_agents": [],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    }
+  ]
+}

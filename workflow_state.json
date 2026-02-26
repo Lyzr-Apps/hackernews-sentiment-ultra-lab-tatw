@@ -1,0 +1,19 @@
+{
+  "agents": {
+    "hackernews_sentiment_analyzer": {
+      "agent_id": "69a027b18ded04faf8347c28",
+      "node_id": "sentiment_agent",
+      "name": "hackernews_sentiment_analyzer",
+      "description": "Analyzes HackerNews discussions to provide market sentiment analysis for products and technologies",
+      "provider_id": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema_file": "response_schemas/hackernews_sentiment_analyzer_response.json"
+    }
+  },
+  "agent_ids": ["69a027b18ded04faf8347c28"]
+}
